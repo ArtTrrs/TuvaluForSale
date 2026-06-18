@@ -91,18 +91,16 @@
           </div>
         </div>
 
-        <!-- Espaço para imagem da ilha -->
+        <!-- Imagem da ilha + bandeira -->
         <div class="about__media">
-          <div class="media-placeholder media-placeholder--ilha">
-            <span class="media-placeholder__icon">🏝️</span>
-            <span class="media-placeholder__text">Foto Aérea de Tuvalu</span>
-            <span class="media-placeholder__hint">Substitua por: &lt;img src="ilha.jpg" alt="Tuvalu vista aérea"&gt;</span>
-          </div>
-          <div class="media-placeholder media-placeholder--bandeira">
-            <span class="media-placeholder__icon">🏳️</span>
-            <span class="media-placeholder__text">Bandeira de Tuvalu</span>
-            <span class="media-placeholder__hint">Substitua por: &lt;img src="bandeira.png" alt="Bandeira de Tuvalu"&gt;</span>
-          </div>
+          <figure class="media-card media-card--ilha">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Tuvalu_Funafuti_Atoll.JPG?width=800" alt="Vista aérea do atol de Funafuti, Tuvalu" loading="lazy" />
+            <figcaption>Vista aérea do atol de Funafuti — <a href="https://commons.wikimedia.org/wiki/File:Tuvalu_Funafuti_Atoll.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption>
+          </figure>
+          <figure class="media-card media-card--bandeira">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Tuvalu.svg?width=220" alt="Bandeira oficial de Tuvalu" loading="lazy" />
+            <figcaption>Bandeira oficial de Tuvalu — <a href="https://commons.wikimedia.org/wiki/File:Flag_of_Tuvalu.svg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption>
+          </figure>
         </div>
       </div>
     </div>
@@ -116,22 +114,38 @@
       <span class="section__eyebrow section__eyebrow--light">Galeria</span>
       <h2 class="section__title section__title--light">Conheça sua futura propriedade</h2>
       <div class="gallery__grid">
-        <div class="gallery__item media-placeholder media-placeholder--gallery">
-          <span class="media-placeholder__icon">📸</span>
-          <span class="media-placeholder__text">Praia de Funafuti</span>
+        <figure class="gallery__item">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Tuvalu_Funafuti_atoll_beach.jpg?width=600" alt="Praia do atol de Funafuti, Tuvalu" loading="lazy" />
+          <figcaption>Praia de Funafuti</figcaption>
+        </figure>
+        <figure class="gallery__item">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Coral_Atoll_(28966820215).jpg?width=600" alt="Recife de coral em atol do Pacífico" loading="lazy" />
+          <figcaption>Recife de Coral</figcaption>
+        </figure>
+        <figure class="gallery__item">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Main_Street_in_Funafuti(GN00313).jpg?width=600" alt="Rua principal em Funafuti, Tuvalu" loading="lazy" />
+          <figcaption>Vila Local — Funafuti</figcaption>
+        </figure>
+        <figure class="gallery__item">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Tuvalu_Funafuti_Atoll_from_the_Airplane.jpg?width=600" alt="Atol de Funafuti visto do avião" loading="lazy" />
+          <figcaption>Vista do Avião</figcaption>
+        </figure>
+      </div>
+      <p class="gallery__credit">Imagens: <a href="https://commons.wikimedia.org/wiki/Category:Tuvalu" target="_blank" rel="noopener">Wikimedia Commons</a>, sob licenças Creative Commons.</p>
+
+      <!-- Vídeo sobre Tuvalu -->
+      <div class="video-block">
+        <h3 class="video-block__title">Veja Tuvalu em movimento</h3>
+        <div class="video-wrapper">
+          <iframe
+            src="https://www.youtube.com/embed/H-ar5drhjzU"
+            title="Tuvalu: a country being lost to rising sea levels"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen>
+          </iframe>
         </div>
-        <div class="gallery__item media-placeholder media-placeholder--gallery">
-          <span class="media-placeholder__icon">📸</span>
-          <span class="media-placeholder__text">Recife de Coral</span>
-        </div>
-        <div class="gallery__item media-placeholder media-placeholder--gallery">
-          <span class="media-placeholder__icon">📸</span>
-          <span class="media-placeholder__text">Vila Local</span>
-        </div>
-        <div class="gallery__item media-placeholder media-placeholder--gallery">
-          <span class="media-placeholder__icon">📸</span>
-          <span class="media-placeholder__text">Pôr do Sol</span>
-        </div>
+        <p class="video-block__credit">Vídeo: documentário sobre Tuvalu e mudanças climáticas — via YouTube.</p>
       </div>
     </div>
   </section>
